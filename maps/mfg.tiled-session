@@ -1,0 +1,70 @@
+{
+    "activeFile": "level.tmx",
+    "expandedProjectPaths": [
+    ],
+    "file.lastUsedOpenFilter": "All Files (*)",
+    "fileStates": {
+        "basic.tmx": {
+            "expandedObjectLayers": [
+                2
+            ],
+            "scale": 0.75,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 538.6666666666666,
+                "y": 666.6666666666665
+            }
+        },
+        "basictest.tmx": {
+            "scale": 1,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 479,
+                "y": 297
+            }
+        },
+        "level.tmx": {
+            "expandedObjectLayers": [
+                2
+            ],
+            "scale": 0.5,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 318,
+                "y": 10898
+            }
+        },
+        "tutorial.tmx": {
+            "expandedObjectLayers": [
+                2,
+                3,
+                4
+            ],
+            "scale": 1,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 400,
+                "y": 300
+            }
+        }
+    },
+    "last.exportedFilePath": "/home/sasha/Documents/being creative/love2d games/mfg/maps",
+    "map.height": 30,
+    "map.lastUsedExportFilter": "All Files (*)",
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 20,
+    "map.tileWidth": 20,
+    "map.width": 40,
+    "openFiles": [
+        "level.tmx",
+        "tutorial.tmx"
+    ],
+    "project": "mfg.tiled-project",
+    "property.type": "bool",
+    "recentFiles": [
+        "tutorial.tmx",
+        "level.tmx",
+        "basic.tmx",
+        "basictest.tmx"
+    ]
+}

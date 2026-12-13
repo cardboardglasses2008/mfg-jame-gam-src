@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="40" height="30" tilewidth="20" tileheight="20" infinite="0" nextlayerid="5" nextobjectid="12">
+ <editorsettings>
+  <export target="tutorial.lua" format="lua"/>
+ </editorsettings>
+ <objectgroup id="2" name="walls">
+  <object id="1" x="180" y="280" width="440" height="40"/>
+  <object id="2" x="180" y="320" width="20" height="200"/>
+  <object id="3" x="180" y="520" width="440" height="40"/>
+  <object id="9" x="200" y="400" width="260" height="20"/>
+  <object id="4" x="600" y="320" width="20" height="200"/>
+  <object id="6" x="460" y="480" width="140">
+   <properties>
+    <property name="bridge" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="7" x="460" y="440" width="140">
+   <properties>
+    <property name="bridge" type="bool" value="true"/>
+   </properties>
+  </object>
+  <object id="8" x="460" y="400" width="140">
+   <properties>
+    <property name="bridge" type="bool" value="true"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup id="4" name="demoplants">
+  <object id="10" x="260" y="400">
+   <point/>
+  </object>
+  <object id="11" x="380" y="400">
+   <point/>
+  </object>
+ </objectgroup>
+ <objectgroup id="3" name="spawn">
+  <object id="5" x="240" y="490">
+   <point/>
+  </object>
+ </objectgroup>
+</map>

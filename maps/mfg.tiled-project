@@ -1,0 +1,33 @@
+{
+    "automappingRulesFile": "",
+    "commands": [
+    ],
+    "compatibilityVersion": 1100,
+    "extensionsPath": "extensions",
+    "folders": [
+        "."
+    ],
+    "properties": [
+    ],
+    "propertyTypes": [
+        {
+            "color": "#ff613583",
+            "drawFill": true,
+            "id": 1,
+            "members": [
+                {
+                    "name": "fuddy duddy",
+                    "type": "string",
+                    "value": "abcdefg"
+                }
+            ],
+            "name": "walls",
+            "type": "class",
+            "useAs": [
+                "property",
+                "layer",
+                "project"
+            ]
+        }
+    ]
+}
